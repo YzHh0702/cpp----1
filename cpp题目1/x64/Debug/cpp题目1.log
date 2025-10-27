@@ -1,0 +1,6 @@
+﻿  字符串处理与单词统计.cpp
+E:\robomaster\cpp题目1\cpp题目1\字符串处理与单词统计.cpp(30,44): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+E:\robomaster\cpp题目1\cpp题目1\字符串处理与单词统计.cpp(35,36): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+E:\robomaster\cpp题目1\cpp题目1\字符串处理与单词统计.cpp(50,42): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+E:\robomaster\cpp题目1\cpp题目1\字符串处理与单词统计.cpp(54,34): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  cpp题目1.vcxproj -> E:\robomaster\cpp题目1\x64\Debug\cpp题目1.exe
